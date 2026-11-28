@@ -77,3 +77,5 @@ python graficar.py                     # curvas de aprendizaje y boxplots -> gra
 - `resultados/` — JSON de resultado, `entrenamiento.csv` y `tabla_q.json` de cada laberinto.
 - `experimentos/` — `repeticiones.csv` (una fila por corrida) y `resumen.md`.
 - `graficas/` — curvas y boxplots usados en el documento.
+- `capturas/` — capturas del Visualizador del TestBed.
+- `video.mov` — video: entrenamiento, resultado en el TestBed y comparación contra las referencias.
