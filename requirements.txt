@@ -1,0 +1,3 @@
+# qlearning.py, astar.py y experimentos.py solo usan la biblioteca estándar de Python (>= 3.8).
+# matplotlib se usa para las gráficas (graficar.py) y el diagrama (diagrama_agente.py).
+matplotlib==3.5.3

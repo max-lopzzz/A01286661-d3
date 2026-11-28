@@ -1,0 +1,124 @@
+laberinto,experimento,variante,semilla,llega,pasos_final,ep_convergencia,pct_episodios_meta,choques_totales,pasos_totales,nodos,tiempo_s,episodios,alpha
+laberinto_Facil,A*,A*,,1,14,,,0,,20,7.1e-05,,
+laberinto_Facil,recompensas,propias (-1/-10/+10),1,1,14,19,98.6,1275,12668,54,0.0521,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),2,1,14,11,98.8,1243,12633,54,0.0526,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),3,1,14,13,98.4,1394,12872,54,0.0403,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),4,1,14,13,99.0,1219,12067,54,0.0353,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),5,1,14,11,99.0,1314,12535,54,0.0354,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),6,1,14,16,99.0,1224,12205,54,0.0329,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),7,1,14,18,98.4,1338,12662,54,0.0393,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),8,1,14,13,99.0,1304,13022,54,0.0382,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),9,1,14,18,98.4,1375,12879,54,0.0365,500,0.9
+laberinto_Facil,recompensas,propias (-1/-10/+10),10,1,14,17,98.6,1422,12905,54,0.0373,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),1,1,14,18,98.4,12540,13032,54,0.0359,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),2,1,14,16,98.8,12585,13079,54,0.0349,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),3,1,14,15,98.8,12025,12519,54,0.0346,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),4,1,14,12,99.2,11818,12314,54,0.0321,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),5,1,14,11,99.0,12040,12535,54,0.0325,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),6,1,14,17,99.0,11621,12116,54,0.0322,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),7,1,14,18,98.8,12323,12817,54,0.0335,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),8,1,14,22,98.6,12314,12807,54,0.033,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),9,1,14,27,98.6,12073,12566,54,0.033,500,0.9
+laberinto_Facil,recompensas,referencia (-1/-1/+100),10,1,14,17,98.6,12438,12931,54,0.033,500,0.9
+laberinto_Facil,alpha,α=0.1,1,1,14,168,98.0,1905,15645,54,0.037,500,0.1
+laberinto_Facil,alpha,α=0.1,2,1,14,159,98.6,1769,15110,54,0.0362,500,0.1
+laberinto_Facil,alpha,α=0.1,3,1,14,176,97.8,1736,15254,54,0.0393,500,0.1
+laberinto_Facil,alpha,α=0.1,4,1,14,189,98.0,1824,15462,54,0.0476,500,0.1
+laberinto_Facil,alpha,α=0.1,5,1,14,166,97.8,1770,15217,54,0.042,500,0.1
+laberinto_Facil,alpha,α=0.1,6,1,14,161,98.2,1828,15214,54,0.0383,500,0.1
+laberinto_Facil,alpha,α=0.1,7,1,14,170,97.6,1910,15283,54,0.0421,500,0.1
+laberinto_Facil,alpha,α=0.1,8,1,14,175,98.2,1780,15365,54,0.0384,500,0.1
+laberinto_Facil,alpha,α=0.1,9,1,14,151,97.6,1768,15353,54,0.0419,500,0.1
+laberinto_Facil,alpha,α=0.1,10,1,14,185,97.2,1972,15828,54,0.0448,500,0.1
+laberinto_Facil,alpha,α=0.5,1,1,14,28,98.8,1319,12728,54,0.04,500,0.5
+laberinto_Facil,alpha,α=0.5,2,1,14,26,99.0,1294,12865,54,0.0356,500,0.5
+laberinto_Facil,alpha,α=0.5,3,1,14,23,98.4,1358,12815,54,0.0332,500,0.5
+laberinto_Facil,alpha,α=0.5,4,1,14,32,98.4,1266,12627,54,0.0339,500,0.5
+laberinto_Facil,alpha,α=0.5,5,1,14,19,99.0,1304,12612,54,0.0332,500,0.5
+laberinto_Facil,alpha,α=0.5,6,1,14,26,98.6,1359,12862,54,0.0331,500,0.5
+laberinto_Facil,alpha,α=0.5,7,1,14,28,98.4,1372,12811,54,0.0331,500,0.5
+laberinto_Facil,alpha,α=0.5,8,1,14,30,98.8,1268,12742,54,0.0325,500,0.5
+laberinto_Facil,alpha,α=0.5,9,1,14,29,98.4,1368,12479,54,0.0324,500,0.5
+laberinto_Facil,alpha,α=0.5,10,1,14,20,98.4,1484,13402,54,0.0365,500,0.5
+laberinto_Medio,A*,A*,,1,28,,,0,,68,0.000247,,
+laberinto_Medio,recompensas,propias (-1/-10/+10),1,1,28,49,99.0,5473,51804,181,0.1359,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),2,1,28,53,99.11,5584,52177,181,0.1319,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),3,1,28,45,98.89,5956,53036,181,0.1324,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),4,1,28,88,99.56,5100,49732,181,0.1301,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),5,1,28,51,98.67,5709,52846,181,0.1293,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),6,1,28,44,98.44,5951,54291,181,0.1606,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),7,1,28,54,98.44,5797,53240,181,0.129,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),8,1,28,52,99.0,5381,51272,181,0.1279,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),9,1,28,39,98.89,5793,53259,181,0.1307,900,0.9
+laberinto_Medio,recompensas,propias (-1/-10/+10),10,1,28,38,98.89,5619,52905,181,0.139,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),1,1,28,38,98.44,52026,52912,181,0.1348,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),2,1,28,22,99.22,49531,50424,181,0.1251,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),3,1,28,21,98.89,50778,51668,181,0.1298,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),4,1,28,23,99.11,51318,52210,181,0.1289,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),5,1,28,31,98.67,51869,52757,181,0.1292,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),6,1,28,30,98.44,53847,54733,181,0.1326,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),7,1,28,34,98.67,54203,55091,181,0.1381,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),8,1,28,31,99.22,48886,49779,181,0.1253,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),9,1,28,21,98.78,51740,52629,181,0.1314,900,0.9
+laberinto_Medio,recompensas,referencia (-1/-1/+100),10,1,28,31,99.0,51791,52682,181,0.1635,900,0.9
+laberinto_Medio,alpha,α=0.1,1,1,28,810,98.22,8451,74649,181,0.2202,900,0.1
+laberinto_Medio,alpha,α=0.1,2,1,28,646,98.33,9205,78812,181,0.1802,900,0.1
+laberinto_Medio,alpha,α=0.1,3,1,28,612,97.89,9267,79646,181,0.1803,900,0.1
+laberinto_Medio,alpha,α=0.1,4,1,28,647,98.0,9137,78812,181,0.1723,900,0.1
+laberinto_Medio,alpha,α=0.1,5,1,28,631,98.0,9266,79149,181,0.1893,900,0.1
+laberinto_Medio,alpha,α=0.1,6,1,28,721,98.44,8924,76987,181,0.2102,900,0.1
+laberinto_Medio,alpha,α=0.1,7,1,28,644,98.67,8967,78793,181,0.2729,900,0.1
+laberinto_Medio,alpha,α=0.1,8,1,28,651,98.22,8989,77866,181,0.2044,900,0.1
+laberinto_Medio,alpha,α=0.1,9,1,28,672,98.11,8675,77318,181,0.1636,900,0.1
+laberinto_Medio,alpha,α=0.1,10,1,28,746,98.56,8738,76157,181,0.1618,900,0.1
+laberinto_Medio,alpha,α=0.5,1,1,28,99,98.67,5904,52682,181,0.1281,900,0.5
+laberinto_Medio,alpha,α=0.5,2,1,28,81,98.89,5767,53355,181,0.1363,900,0.5
+laberinto_Medio,alpha,α=0.5,3,1,28,81,98.89,6161,55239,181,0.1527,900,0.5
+laberinto_Medio,alpha,α=0.5,4,1,28,84,99.33,5649,53560,181,0.1551,900,0.5
+laberinto_Medio,alpha,α=0.5,5,1,28,95,98.78,5970,52901,181,0.1397,900,0.5
+laberinto_Medio,alpha,α=0.5,6,1,28,91,98.56,6020,54685,181,0.135,900,0.5
+laberinto_Medio,alpha,α=0.5,7,1,28,102,98.56,6355,55144,181,0.1362,900,0.5
+laberinto_Medio,alpha,α=0.5,8,1,28,89,98.78,6071,54664,181,0.1353,900,0.5
+laberinto_Medio,alpha,α=0.5,9,1,28,94,98.56,5992,54373,181,0.1313,900,0.5
+laberinto_Medio,alpha,α=0.5,10,1,28,104,98.78,5987,53750,181,0.1324,900,0.5
+laberinto_Dificil,A*,A*,,1,48,,,0,,132,0.000444,,
+laberinto_Dificil,recompensas,propias (-1/-10/+10),1,1,48,85,98.92,42922,295306,430,0.8376,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),2,1,48,95,99.12,39915,282306,430,0.851,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),3,1,48,72,99.04,40546,284301,430,0.8094,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),4,1,48,91,99.08,40860,285086,430,0.8311,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),5,1,48,89,98.84,42224,291870,430,0.9979,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),6,1,48,98,99.08,42292,291111,430,0.7195,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),7,1,48,102,99.12,42322,287958,430,0.7701,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),8,1,48,82,98.96,42001,292854,430,0.7161,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),9,1,48,98,98.96,41363,289326,430,0.7265,2500,0.9
+laberinto_Dificil,recompensas,propias (-1/-10/+10),10,1,48,68,98.96,42056,290137,430,0.7447,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),1,1,48,47,99.12,279015,281493,430,0.6832,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),2,1,48,59,98.96,285440,287914,430,0.6843,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),3,1,48,45,99.12,280462,282940,430,0.6852,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),4,1,48,59,98.96,286191,288665,430,0.7173,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),5,1,48,62,98.92,291764,294237,430,0.7352,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),6,1,48,57,99.08,287487,289964,430,0.704,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),7,1,48,54,99.12,284118,286596,430,0.6815,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),8,1,48,47,99.0,289310,291785,430,0.7072,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),9,1,48,53,99.16,276126,278605,430,0.6659,2500,0.9
+laberinto_Dificil,recompensas,referencia (-1/-1/+100),10,1,48,49,99.08,285443,287920,430,0.6846,2500,0.9
+laberinto_Dificil,alpha,α=0.1,1,1,48,1912,98.2,70997,443123,430,0.925,2500,0.1
+laberinto_Dificil,alpha,α=0.1,2,1,48,1937,98.36,70128,439436,430,1.191,2500,0.1
+laberinto_Dificil,alpha,α=0.1,3,1,48,1958,98.48,71010,442169,430,0.9616,2500,0.1
+laberinto_Dificil,alpha,α=0.1,4,1,48,1597,98.16,70972,445675,430,2.1977,2500,0.1
+laberinto_Dificil,alpha,α=0.1,5,1,48,1803,98.48,70947,442586,430,1.3231,2500,0.1
+laberinto_Dificil,alpha,α=0.1,6,1,48,1735,98.4,69331,439905,430,0.9795,2500,0.1
+laberinto_Dificil,alpha,α=0.1,7,1,48,1734,98.64,70335,440188,430,0.9314,2500,0.1
+laberinto_Dificil,alpha,α=0.1,8,1,48,1749,98.28,71334,444808,430,0.9514,2500,0.1
+laberinto_Dificil,alpha,α=0.1,9,1,48,1951,98.16,71692,444150,430,0.918,2500,0.1
+laberinto_Dificil,alpha,α=0.1,10,1,48,1731,98.32,71670,445668,430,0.9548,2500,0.1
+laberinto_Dificil,alpha,α=0.5,1,1,48,129,99.12,43566,296267,430,0.7198,2500,0.5
+laberinto_Dificil,alpha,α=0.5,2,1,48,135,98.96,44435,298887,430,1.4642,2500,0.5
+laberinto_Dificil,alpha,α=0.5,3,1,48,121,98.88,45183,302790,430,2.609,2500,0.5
+laberinto_Dificil,alpha,α=0.5,4,1,48,172,98.92,44785,301492,430,1.6067,2500,0.5
+laberinto_Dificil,alpha,α=0.5,5,1,48,110,98.84,45692,303805,430,1.9148,2500,0.5
+laberinto_Dificil,alpha,α=0.5,6,1,48,127,98.8,45550,302617,430,0.9225,2500,0.5
+laberinto_Dificil,alpha,α=0.5,7,1,48,150,98.96,43896,296823,430,0.8022,2500,0.5
+laberinto_Dificil,alpha,α=0.5,8,1,48,116,98.88,44341,297430,430,0.7271,2500,0.5
+laberinto_Dificil,alpha,α=0.5,9,1,48,125,99.04,44643,299694,430,0.7693,2500,0.5
+laberinto_Dificil,alpha,α=0.5,10,1,48,135,98.92,44916,301768,430,0.789,2500,0.5
