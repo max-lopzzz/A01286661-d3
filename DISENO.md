@@ -239,16 +239,19 @@ Zoom a los primeros 200 episodios: en azul los pasos de cada episodio (con explo
 
 ### 5.6 Comparación en el TestBed
 
-Subí los tres `resultado_qlearning.json` al TestBed y los comparé en el Visualizador contra el **A\* de referencia**:
+Subí los tres `resultado_qlearning.json` al TestBed y los comparé en el Visualizador contra el **A\* de referencia** y el **Q-Learning de referencia**:
 
 | Laberinto | Algoritmo | Pasos | Nodos explorados | Tiempo a la meta (s) |
 |---|---|---|---|---|
 | Fácil 8×8 | **Mi Q-Learning** | 14 | 54 | 0.035 |
 | Fácil 8×8 | A\* (referencia) | 14 | 49 | 0.001 |
+| Fácil 8×8 | Q-Learning (referencia) | 14 | 54 | 0.034 |
 | Medio 15×15 | **Mi Q-Learning** | 28 | 181 | 0.122 |
 | Medio 15×15 | A\* (referencia) | 28 | 139 | 0.001 |
+| Medio 15×15 | Q-Learning (referencia) | 28 | 181 | 0.070 |
 | Difícil 25×25 | **Mi Q-Learning** | 48 | 430 | 0.701 |
 | Difícil 25×25 | A\* (referencia) | 48 | 259 | 0.003 |
+| Difícil 25×25 | Q-Learning (referencia) | 48 | 430 | 0.134 |
 
 (El tiempo de mi Q-Learning varía un poco entre corridas —0.035 a 0.11 s en el Fácil— porque depende de la carga de la computadora; los pasos, la ruta y los nodos son siempre los mismos con la semilla 42.)
 
@@ -257,8 +260,9 @@ Subí los tres `resultado_qlearning.json` al TestBed y los comparé en el Visual
 - **Pasos iguales en los tres:** mi Q-Learning aprendió exactamente la longitud óptima que encuentra A\*. Las rutas no son necesariamente las mismas celdas (hay varias rutas óptimas), pero sí igual de cortas.
 - **Nodos:** Q-Learning visita **todas** las celdas libres alcanzables (54 de 54 en el Fácil, 181 y 430 en los otros), porque para aprender tiene que explorar a ciegas. A\* de referencia explora 49, 139 y 259: entre 10 % y 40 % menos, y la diferencia crece con el tamaño del laberinto. (Mi A\* del D2 exploraba aún menos —20, 68 y 132— porque desempata los empates en `f` por menor `h`; el de referencia desempata distinto.)
 - **Tiempo:** A\* tarda 1–3 ms; Q-Learning de 35 a 700 ms, es decir **35 a 230 veces más** (en el TestBed) porque entrena cientos o miles de episodios antes de poder dar la ruta. A\* solo hace una búsqueda porque ya conoce el mapa.
+- **Contra el Q-Learning de referencia:** mismos **pasos** (14, 28, 48) y mismos **nodos** (54, 181, 430) en los tres laberintos: los dos aprendieron la ruta óptima y los dos terminan visitando todas las celdas libres alcanzables, así que en calidad del resultado no hay diferencia. La diferencia está en el **tiempo**: en el Fácil son prácticamente iguales (0.035 vs. 0.034 s), pero el de referencia es 1.7× más rápido en el Medio (0.070 vs. 0.122 s) y 5.2× en el Difícil (0.134 vs. 0.701 s). No conozco su código, pero las causas probables son: (1) entrena **menos episodios** — yo uso 2 500 en el Difícil aunque la ruta greedy ya es estable hacia el episodio 66–90, y además evalúo la ruta greedy después de cada episodio para el CSV —, y (2) sus recompensas **convergen en menos episodios** (+100 en la meta, ver abajo), así que puede entrenar menos y llegar a la misma ruta. Ajustar mis episodios a ~300–500 en el Difícil reduciría mi tiempo varias veces sin cambiar la ruta.
 
-**Capturas del Visualizador** (mi Q-Learning con A\* de referencia como base):
+**Capturas del Visualizador — mi Q-Learning con el A\* de referencia como base:**
 
 ![TestBed — Fácil](capturas/testbed_facil.png)
 
@@ -272,12 +276,26 @@ Subí los tres `resultado_qlearning.json` al TestBed y los comparé en el Visual
 
 *Difícil 25×25 (isométrica): Q-Learning 48 pasos / 430 nodos / 0.70 s vs. A\* 48 / 259 / 0.00 s.*
 
+**Capturas del Visualizador — mi Q-Learning con el Q-Learning de referencia como base:**
+
+![TestBed — Fácil vs. Q-Learning de referencia](capturas/testbed_qref_facil.png)
+
+*Fácil 8×8 (top-down): mi Q-Learning 14 pasos / 54 nodos / 0.03 s vs. Q-Learning de referencia 14 / 54 / 0.03 s.*
+
+![TestBed — Medio vs. Q-Learning de referencia](capturas/testbed_qref_medio.png)
+
+*Medio 15×15 (isométrica): mi Q-Learning 28 pasos / 181 nodos / 0.12 s vs. Q-Learning de referencia 28 / 181 / 0.07 s.*
+
+![TestBed — Difícil vs. Q-Learning de referencia](capturas/testbed_qref_dificil.png)
+
+*Difícil 25×25 (isométrica): mi Q-Learning 48 pasos / 430 nodos / 0.70 s vs. Q-Learning de referencia 48 / 430 / 0.13 s.*
+
 **¿Cómo influyen las recompensas del Q-Learning de referencia (−1 por paso, +100 en la meta, sin castigo por choque)?** Lo simulé con mi mismo código (fila "recompensas TestBed" de la tabla 5.5):
 
 - **Converge en menos episodios** en el Medio y el Difícil (28 vs. 51 y 53 vs. 88). Con +100 y γ = 0.95 los valores cerca de la meta se vuelven **positivos** (+100 descontado por distancia), así que la "pendiente" hacia la meta es muy marcada y la ruta greedy apunta hacia ella en cuanto se propaga el premio. Con +10, a más de ~10 pasos de la meta todos los valores son negativos (≈ −1/(1−γ) = −20 en el límite) y en una zona poco explorada el 0 inicial de una acción no probada se ve "mejor" que el camino conocido, así que el agente tarda más en fijar la ruta.
 - **Choca 7 a 9 veces más** (51 599 vs. 5 636 choques en el Medio). Si chocar cuesta lo mismo que dar un paso (−1), intentar entrar a una pared no se distingue mucho de moverse, y el agente no aprende a evitar paredes hasta que el +100 llega a esa celda. Con −10 aprende a evitar cada pared desde el primer choque.
 - **La ruta final es la misma** (óptima) en ambos casos, porque las dos funciones de recompensa castigan cada paso: a la larga ambas prefieren la ruta más corta. Las diferencias están en el **costo del aprendizaje**, no en el resultado.
-- En el TestBed, los **nodos explorados** de los dos Q-Learning deberían ser parecidos (ambos terminan visitando casi todo el laberinto) y ambos tardan mucho más que el A\* de referencia; los pasos deben coincidir con A\* si los dos entrenaron lo suficiente.
+- **Esto coincide con lo que se ve en el TestBed:** mismos pasos y mismos nodos para los dos Q-Learning (las recompensas no cambian la ruta final ni las celdas que se terminan visitando), y diferencias solo en el costo del entrenamiento (tiempo). Ambos tardan mucho más que el A\* de referencia.
 
 ---
 
