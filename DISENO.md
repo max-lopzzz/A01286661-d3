@@ -239,23 +239,38 @@ Zoom a los primeros 200 episodios: en azul los pasos de cada episodio (con explo
 
 ### 5.6 Comparación en el TestBed
 
-> **Completar con los números del Visualizador** (mi Q-Learning vs. A\* de referencia vs. Q-Learning de referencia) y agregar la captura.
+Subí los tres `resultado_qlearning.json` al TestBed y los comparé en el Visualizador contra el **A\* de referencia**:
 
-| Laberinto | Algoritmo | Pasos | Nodos explorados | Tiempo (s) |
+| Laberinto | Algoritmo | Pasos | Nodos explorados | Tiempo a la meta (s) |
 |---|---|---|---|---|
-| Fácil | **Mi Q-Learning** | 14 | 54 | 0.037 |
-| Fácil | A\* (referencia) | | | |
-| Fácil | Q-Learning (referencia) | | | |
-| Medio | **Mi Q-Learning** | 28 | 181 | 0.171 |
-| Medio | A\* (referencia) | | | |
-| Medio | Q-Learning (referencia) | | | |
-| Difícil | **Mi Q-Learning** | 48 | 430 | 0.745 |
-| Difícil | A\* (referencia) | | | |
-| Difícil | Q-Learning (referencia) | | | |
+| Fácil 8×8 | **Mi Q-Learning** | 14 | 54 | 0.035 |
+| Fácil 8×8 | A\* (referencia) | 14 | 49 | 0.001 |
+| Medio 15×15 | **Mi Q-Learning** | 28 | 181 | 0.122 |
+| Medio 15×15 | A\* (referencia) | 28 | 139 | 0.001 |
+| Difícil 25×25 | **Mi Q-Learning** | 48 | 430 | 0.701 |
+| Difícil 25×25 | A\* (referencia) | 48 | 259 | 0.003 |
 
-*Captura del Visualizador:* `![Visualizador](capturas/visualizador.png)`
+(El tiempo de mi Q-Learning varía un poco entre corridas —0.035 a 0.11 s en el Fácil— porque depende de la carga de la computadora; los pasos, la ruta y los nodos son siempre los mismos con la semilla 42.)
 
-Como referencia, mi A\* del Desafío 2 dio 14 / 28 / 48 pasos con 20 / 68 / 132 nodos.
+**Diferencias:**
+
+- **Pasos iguales en los tres:** mi Q-Learning aprendió exactamente la longitud óptima que encuentra A\*. Las rutas no son necesariamente las mismas celdas (hay varias rutas óptimas), pero sí igual de cortas.
+- **Nodos:** Q-Learning visita **todas** las celdas libres alcanzables (54 de 54 en el Fácil, 181 y 430 en los otros), porque para aprender tiene que explorar a ciegas. A\* de referencia explora 49, 139 y 259: entre 10 % y 40 % menos, y la diferencia crece con el tamaño del laberinto. (Mi A\* del D2 exploraba aún menos —20, 68 y 132— porque desempata los empates en `f` por menor `h`; el de referencia desempata distinto.)
+- **Tiempo:** A\* tarda 1–3 ms; Q-Learning de 35 a 700 ms, es decir **35 a 230 veces más** (en el TestBed) porque entrena cientos o miles de episodios antes de poder dar la ruta. A\* solo hace una búsqueda porque ya conoce el mapa.
+
+**Capturas del Visualizador** (mi Q-Learning con A\* de referencia como base):
+
+![TestBed — Fácil](capturas/testbed_facil.png)
+
+*Fácil 8×8 (top-down): Q-Learning 14 pasos / 54 nodos / 0.03 s vs. A\* 14 / 49 / 0.00 s.*
+
+![TestBed — Medio](capturas/testbed_medio.png)
+
+*Medio 15×15 (isométrica): Q-Learning 28 pasos / 181 nodos / 0.12 s vs. A\* 28 / 139 / 0.00 s.*
+
+![TestBed — Difícil](capturas/testbed_dificil.png)
+
+*Difícil 25×25 (isométrica): Q-Learning 48 pasos / 430 nodos / 0.70 s vs. A\* 48 / 259 / 0.00 s.*
 
 **¿Cómo influyen las recompensas del Q-Learning de referencia (−1 por paso, +100 en la meta, sin castigo por choque)?** Lo simulé con mi mismo código (fila "recompensas TestBed" de la tabla 5.5):
 
